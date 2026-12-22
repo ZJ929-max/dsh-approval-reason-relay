@@ -2,7 +2,7 @@
   "name": "dsh-approval-reason-relay",
   "version": "0.1.0",
   "description": "用户拒绝一次审批时，把审批方给出的理由（例如自动审查的拒绝理由）带回工具结果，智能体因此知道为什么被拒。",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "type": "module",
   "main": "index.js",
   "exports": {
